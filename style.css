@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color : black;
+}
+
+#counterlabel{
+    font-size: 10em;
+    font-family: 'Courier New', Courier, monospace;
+    color : white;
+}
+
+.button {
+    padding: 10px;
+    background-color: #00ffff; /* Neon cyan */
+    border: 2px solid #00eeff; /* Neon magenta */
+    border-radius: 10px;
+    box-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 15px #ff00ff, 0 0 20px #ff00ff; /* Neon glow */
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    transition: 0.3s;
+    margin: 1%;
+}
+
+.button:hover {
+    cursor: pointer;
+    background-color: #00b3b3; /* Darker neon cyan on hover */
+    box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #ff00ff, 0 0 40px #ff00ff; /* Enhanced glow on hover */
+}
